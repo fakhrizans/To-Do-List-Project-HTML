@@ -1,0 +1,31 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="google-chrome">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To Do List</title>
+</head>
+<body>
+    <div class="todo-wrapper">
+        <h2>Kegiatan Hari Ini</h2>
+        <p>Klik 2 Kali listnya, untuk menandakan kegiatan tersebut sudah dilakukan</p>
+
+        <form name="todo-adder">
+            <input type="text" id="todo-entry-box" placeholder="Masukkan kegiatan yang mau dilakukan hari ini" />
+        </form>
+        <button id="add-button" class="pretty-button">Tambahkan</button>
+        <br />
+        <ol id="todo-list">
+        </ol>
+        <div id="control-wrapper">
+            <button id="clear-completed-button" onclick="clearCompletedToDoItems()" class="pretty-button">Hilangkan list yang selesai</button>
+            <button id="empty-button" onclick="emptyList()" class="pretty-button">Hapus semua list</button>
+            <button id="save-button" onclick="saveList()" class="pretty-button">Simpan list</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
